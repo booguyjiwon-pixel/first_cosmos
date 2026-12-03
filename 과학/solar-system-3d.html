@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 3D | 우주과학</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Three.js 불러오기 주소 (버전 고정) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body class="page-3d">
+  <div class="stars"></div>
+  <div class="stars2"></div>
+
+  <header>
+    <h1><a href="index.html">COSMOS <span>✦</span> 우주과학</a></h1>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="solar-system.html">태양계</a>
+      <a href="solar-system-3d.html" class="active">태양계 3D</a>
+    </nav>
+  </header>
+
+  <section class="space-stage" id="space-stage" aria-label="3D 태양계">
+    <div class="space-canvas"></div>
+    <div class="space-labels"></div>
+
+    <div class="space-title">
+      <p class="breadcrumb"><a href="index.html">홈</a> › 태양계 3D</p>
+      <h2>태양계 3D</h2>
+      <p class="space-hint">드래그해서 돌리고, 휠로 확대해요. 행성을 누르면 따라가요.</p>
+    </div>
+
+    <aside class="space-info" hidden>
+      <button type="button" class="space-info-close" aria-label="정보 닫기">✕</button>
+      <div class="space-info-body"></div>
+    </aside>
+
+    <div class="space-controls">
+      <div class="space-planets" role="toolbar" aria-label="천체 고르기"></div>
+      <div class="space-toolbar">
+        <button type="button" data-action="play" aria-pressed="false">⏸ 일시정지</button>
+        <label class="space-speed">
+          속도
+          <input type="range" min="0" max="7" step="1" value="2" aria-label="공전 속도">
+          <output>1x</output>
+        </label>
+        <button type="button" data-action="orbits" aria-pressed="true">궤도선</button>
+        <button type="button" data-action="labels" aria-pressed="true">이름표</button>
+        <button type="button" data-action="reset">전체 보기</button>
+      </div>
+    </div>
+
+    <p class="space-note">※ 행성 크기와 거리는 보기 쉽게 줄였어요. 행성의 공전 속도는 실제 비율이에요.</p>
+
+    <div class="space-loading">3D 우주를 준비하고 있어요…</div>
+  </section>
+
+  <footer>
+    &copy; 2026 COSMOS 우주과학 · 별을 보며 꿈꾸는 모든 탐험가에게
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script type="module" src="js/solar3d.js"></script>
+</body>
+</html>

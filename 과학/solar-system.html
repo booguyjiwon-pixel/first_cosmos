@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 | 우주과학</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="stars2"></div>
+
+  <header>
+    <h1><a href="index.html">COSMOS <span>✦</span> 우주과학</a></h1>
+    <nav>
+      <a href="index.html">홈</a>
+      <a href="solar-system.html" class="active">태양계</a>
+      <a href="solar-system-3d.html">태양계 3D</a>
+      <a href="#" data-modal-open="quiz-modal">문제</a>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <p class="breadcrumb"><a href="index.html">홈</a> › 태양계</p>
+    <div class="sun"></div>
+    <h2>☀️ 태양계</h2>
+    <p>태양과 그 둘레를 도는 8개의 행성을 만나 봐요.</p>
+  </section>
+
+  <div class="layout no-sidebar">
+    <main>
+      <h2 class="section-title">태양계란?</h2>
+      <p class="intro">
+        태양계는 <strong>태양</strong>을 중심으로 그 둘레를 도는 행성, 위성, 소행성, 혜성 등을 모두 합친 것이에요.
+        태양은 스스로 빛을 내는 별이고, 행성들은 태양의 빛을 받아 반짝여요.
+        태양계 전체 질량의 대부분(약 99.8%)이 태양에 모여 있어요.
+      </p>
+
+      <h2 class="section-title">태양에서 가까운 순서</h2>
+      <div class="planet-row" aria-label="태양에서 가까운 순서로 놓인 8개 행성">
+        <div class="planet-dot mercury" data-tab="terrestrial"><span>수성</span></div>
+        <div class="planet-dot venus" data-tab="terrestrial"><span>금성</span></div>
+        <div class="planet-dot earth" data-tab="terrestrial"><span>지구</span></div>
+        <div class="planet-dot mars" data-tab="terrestrial"><span>화성</span></div>
+        <div class="planet-dot jupiter" data-tab="jovian"><span>목성</span></div>
+        <div class="planet-dot saturn" data-tab="jovian"><span>토성</span></div>
+        <div class="planet-dot uranus" data-tab="jovian"><span>천왕성</span></div>
+        <div class="planet-dot neptune" data-tab="jovian"><span>해왕성</span></div>
+      </div>
+      <p class="note">※ 행성의 크기는 실제 비율과 다르게 그렸어요.</p>
+
+      <nav class="tab-nav" role="tablist" aria-label="행성 종류">
+        <button class="tab active" role="tab" aria-selected="true" aria-controls="terrestrial" data-tab="terrestrial">🪨 지구형 행성</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="jovian" data-tab="jovian">🌀 목성형 행성</button>
+      </nav>
+
+      <section class="tab-panel active" id="terrestrial" role="tabpanel">
+        <h2 class="section-title">암석 행성 · 지구형 행성</h2>
+        <p class="intro">태양에 가까운 네 행성은 단단한 암석으로 되어 있고, 크기가 작아요.</p>
+        <div class="planet-cards grid-2">
+          <div class="planet-card clickable" data-modal-open="quiz-modal" data-sfx="mercury" role="button" tabindex="0" aria-label="수성 - 태양계 문제 열기">
+            <div class="planet-head"><i class="mini mercury"></i><h3>수성</h3><span class="card-badge">문제 풀기 →</span></div>
+            <p>태양에서 가장 가깝고, 8개 행성 중 가장 작아요. 공기가 거의 없어서 낮에는 아주 뜨겁고 밤에는 아주 추워요.</p>
+            <ul class="facts">
+              <li><span>태양과의 거리</span>지구의 약 0.4배</li>
+              <li><span>크기 (지구=1)</span>약 0.38</li>
+              <li><span>태양 한 바퀴</span>약 88일</li>
+            </ul>
+          </div>
+          <div class="planet-card clickable" data-modal-open="venus-modal" role="button" tabindex="0" aria-label="금성 - 금성 문제 열기">
+            <div class="planet-head"><i class="mini venus"></i><h3>금성</h3><span class="card-badge">문제 풀기 →</span></div>
+            <p>두꺼운 이산화탄소 구름이 열을 가둬서 태양계에서 가장 뜨거운 행성이에요. 새벽과 저녁 하늘에서 밝게 보여요.</p>
+            <ul class="facts">
+              <li><span>태양과의 거리</span>지구의 약 0.7배</li>
+              <li><span>크기 (지구=1)</span>약 0.95</li>
+              <li><span>태양 한 바퀴</span>약 225일</li>
+            </ul>
+          </div>
+          <div class="planet-card">
+            <div class="planet-head"><i class="mini earth"></i><h3>지구</h3></div>
+            <p>우리가 사는 행성이에요. 액체 상태의 물과 공기가 있어 생명이 살 수 있어요. 위성은 달 하나예요.</p>
+            <ul class="facts">
+              <li><span>태양과의 거리</span>약 1억 5천만 km</li>
+              <li><span>크기 (지구=1)</span>1</li>
+              <li><span>태양 한 바퀴</span>약 365일</li>
+            </ul>
+          </div>
+          <div class="planet-card">
+            <div class="planet-head"><i class="mini mars"></i><h3>화성</h3></div>
+            <p>흙에 녹슨 철 성분이 많아 붉게 보여요. 태양계에서 가장 큰 화산인 올림푸스 화산이 있어요.</p>
+            <ul class="facts">
+              <li><span>태양과의 거리</span>지구의 약 1.5배</li>
+              <li><span>크기 (지구=1)</span>약 0.53</li>
+              <li><span>태양 한 바퀴</span>약 687일</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="jovian" role="tabpanel">
+        <h2 class="section-title">가스 행성 · 목성형 행성</h2>
+        <p class="intro">바깥쪽 네 행성은 주로 기체와 얼음으로 되어 있고, 크기가 크며 모두 고리를 가지고 있어요.</p>
+        <div class="planet-cards grid-2">
+          <div class="planet-card">
+            <div class="planet-head"><i class="mini jupiter"></i><h3>목성</h3></div>
+            <p>태양계에서 가장 큰 행성이에요. 표면의 붉은 점(대적점)은 지구보다 큰 거대한 폭풍이에요.</p>
+            <ul class="facts">
+              <li><span>태양과의 거리</span>지구의 약 5.2배</li>
+              <li><span>크기 (지구=1)</span>약 11</li>
+              <li><span>태양 한 바퀴</span>약 12년</li>
+            </ul>
+          </div>
+          <div class="planet-card">
+            <div class="planet-head"><i class="mini saturn"></i><h3>토성</h3></div>
+            <p>얼음과 암석 조각으로 된 멋진 고리가 있어요. 아주 가벼워서 물보다 밀도가 작아요.</p>
+            <ul class="facts">
+              <li><span>태양과의 거리</span>지구의 약 9.5배</li>
+              <li><span>크기 (지구=1)</span>약 9.4</li>
+              <li><span>태양 한 바퀴</span>약 29년</li>
+            </ul>
+          </div>
+          <div class="planet-card">
+            <div class="planet-head"><i class="mini uranus"></i><h3>천왕성</h3></div>
+            <p>옆으로 거의 누운 채 돌고 있는 특이한 행성이에요. 대기 속 메테인 때문에 청록색으로 보여요.</p>
+            <ul class="facts">
+              <li><span>태양과의 거리</span>지구의 약 19배</li>
+              <li><span>크기 (지구=1)</span>약 4.0</li>
+              <li><span>태양 한 바퀴</span>약 84년</li>
+            </ul>
+          </div>
+          <div class="planet-card">
+            <div class="planet-head"><i class="mini neptune"></i><h3>해왕성</h3></div>
+            <p>태양에서 가장 먼 행성이에요. 태양계에서 가장 센 바람이 부는 푸른 행성이에요.</p>
+            <ul class="facts">
+              <li><span>태양과의 거리</span>지구의 약 30배</li>
+              <li><span>크기 (지구=1)</span>약 3.9</li>
+              <li><span>태양 한 바퀴</span>약 165년</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <a href="index.html" class="back-link">← 홈으로 돌아가기</a>
+    </main>
+
+  </div>
+
+  <!-- 태양계 문제 팝업 -->
+  <div class="modal" id="quiz-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="quiz-modal-title">
+      <button class="modal-close" data-modal-close aria-label="닫기">✕</button>
+      <h2 class="section-title" id="quiz-modal-title">태양계 문제</h2>
+      <div class="quiz-list" data-quiz-set="solar" data-quiz-mode="slide"></div>
+    </div>
+  </div>
+
+  <!-- 금성 문제 팝업 -->
+  <div class="modal" id="venus-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="venus-modal-title">
+      <button class="modal-close" data-modal-close aria-label="닫기">✕</button>
+      <h2 class="section-title" id="venus-modal-title"><i class="mini venus"></i> 금성 문제</h2>
+      <div class="quiz-list" data-quiz-set="venus" data-quiz-mode="slide"></div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 COSMOS 우주과학 · 별을 보며 꿈꾸는 모든 탐험가에게
+  </footer>
+
+  <script src="js/sfx.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

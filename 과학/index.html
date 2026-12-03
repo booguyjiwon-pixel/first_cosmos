@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>우주과학</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="stars2"></div>
+
+  <header>
+    <h1><a href="index.html">COSMOS <span>✦</span> 우주과학</a></h1>
+    <nav>
+      <a href="index.html" class="active">홈</a>
+      <a href="solar-system.html">태양계</a>
+      <a href="solar-system-3d.html">태양계 3D</a>
+      <a href="#topics">탐구 주제</a>
+      <a href="#quiz">문제</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="planet"></div>
+    <h2>우주를 향한 첫걸음</h2>
+    <p>별, 행성, 은하 너머의 비밀을 함께 탐험해요.</p>
+  </section>
+
+  <div class="layout">
+    <main id="topics">
+      <h2 class="section-title">탐구 주제</h2>
+      <div class="cards">
+        <a class="card" href="solar-system.html">
+          <div class="icon">☀️</div>
+          <h3>태양계</h3>
+          <p>태양과 8개의 행성, 위성과 소행성이 어떻게 움직이는지 알아봐요.</p>
+          <span class="more">자세히 보기 →</span>
+        </a>
+        <div class="card">
+          <div class="icon">🌙</div>
+          <h3>달과 지구</h3>
+          <p>달의 모양이 바뀌는 이유와 일식·월식의 원리를 탐구해요.</p>
+        </div>
+        <div class="card">
+          <div class="icon">⭐</div>
+          <h3>별의 일생</h3>
+          <p>별이 태어나고 빛나다가 사라지기까지의 과정을 따라가요.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🌌</div>
+          <h3>은하와 우주</h3>
+          <p>우리은하의 모습과 끝없이 넓어지는 우주에 대해 배워요.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🚀</div>
+          <h3>우주 탐사</h3>
+          <p>로켓, 인공위성, 우주정거장으로 사람들은 우주에 어떻게 갈까요?</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔭</div>
+          <h3>별자리 관측</h3>
+          <p>계절마다 볼 수 있는 별자리를 찾고 직접 관측해 봐요.</p>
+        </div>
+      </div>
+    </main>
+
+    <aside id="quiz">
+      <h2 class="section-title">오늘의 우주 문제</h2>
+      <div class="quiz-list" data-quiz-set="home"></div>
+    </aside>
+  </div>
+
+  <footer>
+    &copy; 2026 COSMOS 우주과학 · 별을 보며 꿈꾸는 모든 탐험가에게
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
